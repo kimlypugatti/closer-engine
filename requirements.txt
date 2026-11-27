@@ -1,2 +1,5 @@
+streamlit
 supabase
-st-theme
+requests
+pandas
+cryptography
